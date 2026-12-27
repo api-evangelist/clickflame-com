@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Supercanic Auto Repair is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://clickflame.com/
+Supercanic Auto Repair is an automotive service provider offering repair, maintenance, and diagnostic services for a wide range of vehicle makes and models. Established in 2004, the company operates multiple locations and emphasizes quality workmanship, transparent pricing, and customer satisfaction. While its public website focuses on SEO and contact information, the business is positioned as a local auto repair shop serving the community with experienced technicians and a commitment to keeping vehicles safe and reliable.
+
+**Areas:** Company · AutoRepair · Automotive · Services · Maintenance
+
+## Supercanic Auto Repair on APIs.io
+
+Everything profiled for Supercanic Auto Repair is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clickflame-com/](https://apis.io/providers/clickflame-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Clickflame API](https://apis.io/apis/clickflame-com/clickflame-api/) — API for Supercanic Auto Repair's platform providing access to business listings, service guides, and location data.
+- [Supercanic Auto Repair API](https://apis.io/apis/clickflame-com/clickflame-com-api/) — Supercanic Auto Repair API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PatchJobsIdRequest](https://apis.io/schemas/clickflame-com/clickflame-com-patch-jobs-id-request/)
+- [PostApiV1JobsJobidMessagesRequest](https://apis.io/schemas/clickflame-com/clickflame-com-post-api-v1-jobs-jobid-messages-request/)
+- [PostApiV1WebhooksRequest](https://apis.io/schemas/clickflame-com/clickflame-com-post-api-v1-webhooks-request/)
+- [PostJobsIdLinesRequest](https://apis.io/schemas/clickflame-com/clickflame-com-post-jobs-id-lines-request/)
+- [PostJobsIdMessagesRequest](https://apis.io/schemas/clickflame-com/clickflame-com-post-jobs-id-messages-request/)
+- [PostJobsIdPaymentsRequest](https://apis.io/schemas/clickflame-com/clickflame-com-post-jobs-id-payments-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clickflame Com Context](https://apis.io/jsonld/clickflame-com/clickflame-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Supercanic Auto Repair API Rules](https://apis.io/rules/clickflame-com/clickflame-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Supercanic Auto Repair Domain Security](https://apis.io/security/clickflame-com/clickflame-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://clickflame.com/)
+- [Documentation](https://clickflame.com/citation-sites/guides)
+- [Blog](https://clickflame.com/blog)
+- [Terms of service](https://clickflame.com/terms)
+- [Privacy policy](https://clickflame.com/privacy-policy)
+- [GitHub](https://github.com/Clickflame)
+
+## API Evangelist rating
+
+**Kin Score 38.1** — thin · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 29.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/clickflame-com/](https://apis.io/providers/clickflame-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Supercanic Auto Repair: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/clickflame-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
